@@ -1,0 +1,115 @@
+{
+  "_description": "Complete parameter set of the port-crane hoisting-drivetrain digital twin used in the Machines manuscript. Every value here is also stated in Section 2 of the paper.",
+  "sampling": {
+    "fs_hz": 20480.0,
+    "n_cycles_default": 32
+  },
+  "gear": {
+    "n_teeth_pinion": 20,
+    "n_teeth_wheel": 71,
+    "contact_ratio": 1.65,
+    "mesh_harmonics": 4,
+    "mesh_harmonic_decay": 0.45,
+    "base_amplitude": 1.0,
+    "residual_runout": 0.06
+  },
+  "bearing": {
+    "n_rollers": 8,
+    "d_roller_mm": 12.0,
+    "d_pitch_mm": 60.0,
+    "contact_angle_deg": 0.0
+  },
+  "duty_cycle": {
+    "t_hoist": 8.0,
+    "t_traverse": 12.0,
+    "t_lower": 8.0,
+    "t_landing": 4.0,
+    "rated_rpm": 1500.0,
+    "ramp_fraction": 0.25,
+    "load_min_t": 4.0,
+    "load_max_t": 32.0,
+    "load_class_edges": [
+      4.0,
+      13.0,
+      22.0,
+      32.0
+    ],
+    "load_speed_derating": 0.45,
+    "setpoint_variation_std": 0.05,
+    "droop_at_max_load": 0.02,
+    "swing_amplitude": 0.012,
+    "swing_freq_hz": 0.35,
+    "speed_ripple": 0.008,
+    "speed_ripple_order": 6.0,
+    "mass_report_std_t": 0.6,
+    "event_jitter_std": 0.02,
+    "segment_jitter_std": 0.15
+  },
+  "transfer_path": {
+    "gear_modes": [
+      [
+        1450.0,
+        0.05,
+        1.0
+      ],
+      [
+        2900.0,
+        0.06,
+        0.6
+      ]
+    ],
+    "bearing_modes": [
+      [
+        6200.0,
+        0.04,
+        1.0
+      ],
+      [
+        8800.0,
+        0.05,
+        0.5
+      ]
+    ]
+  },
+  "disturbance": {
+    "speed_bias": 0.0,
+    "speed_noise_std": 0.0004,
+    "speed_noise_bandwidth": 0.5,
+    "roller_slip_std": 0.012,
+    "noise_level": 0.35,
+    "noise_tilt": 0.8,
+    "impact_rate": 0.8,
+    "impact_amplitude": 2.0
+  },
+  "derived_characteristic_orders": {
+    "GMF_X": 20.0,
+    "gear_ratio": 3.55,
+    "BPFO_X": 3.2,
+    "BPFI_X": 4.8,
+    "BSF_X": 2.4,
+    "FTF_X": 0.4
+  },
+  "fault_configurations": {
+    "background_all_studies": {
+      "gear_wear": 0.1,
+      "bearing_outer": 0.18
+    },
+    "study_03_base": {
+      "gear_wear": 0.2,
+      "gear_eccentricity": 0.15,
+      "gear_tooth_spall": 0.0,
+      "bearing_outer": 0.18,
+      "bearing_inner": 0.0,
+      "unbalance": 0.0
+    },
+    "study_04_severity_sweep": {
+      "gear_eccentricity": [
+        0.0,
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ]
+    }
+  }
+}
