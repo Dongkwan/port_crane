@@ -1,0 +1,28 @@
+
+==========================================================================
+N. does runout alone enable the alignment? (healthy gear)
+==========================================================================
+  runout=0.000  G(20X)=0.99 [0.98, 1.00]  G(1X)=0.18
+  runout=0.005  G(20X)=0.99 [0.98, 1.00]  G(1X)=0.18
+  runout=0.010  G(20X)=0.99 [0.98, 1.00]  G(1X)=0.19
+  runout=0.020  G(20X)=0.99 [0.98, 1.00]  G(1X)=0.20
+  runout=0.040  G(20X)=0.99 [0.98, 1.00]  G(1X)=0.21
+  runout=0.060  G(20X)=0.99 [0.98, 1.00]  G(1X)=0.27
+  runout=0.100  G(20X)=0.99 [0.98, 1.00]  G(1X)=0.51
+  runout=0.150  G(20X)=0.99 [0.98, 1.00]  G(1X)=0.70
+  [cached -> results.json:runout_healthy]
+  [elapsed so far 879 s]
+
+==========================================================================
+O. attributing the loss at high gear-mesh orders
+==========================================================================
+  z= 17  G(reported)=1.00  G(true angle)=1.00  sigma_implied=0.0041 rad  sigma_required=0.0271 rad
+  z= 20  G(reported)=1.00  G(true angle)=1.00  sigma_implied=0.0045 rad  sigma_required=0.0230 rad
+  z= 23  G(reported)=0.99  G(true angle)=1.00  sigma_implied=0.0055 rad  sigma_required=0.0200 rad
+  z= 31  G(reported)=0.16  G(true angle)=0.23  sigma_implied=0.0615 rad  sigma_required=0.0148 rad
+  z= 40  G(reported)=0.21  G(true angle)=0.20  sigma_implied=0.0440 rad  sigma_required=0.0115 rad
+  [cached -> results.json:teeth_diagnostic]
+  [elapsed so far 1194 s]
+
+elapsed 1194 s
+figures written to D:\dongkwan\papers\machines(2026)\outputs\04_acceptance

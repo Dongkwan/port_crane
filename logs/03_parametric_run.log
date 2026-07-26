@@ -1,0 +1,44 @@
+==========================================================================
+A. order-dependent degradation vs speed-reporting error
+==========================================================================
+  eps=0.0e+00  sigma_theta=0.0270 rad  G(20X)=1.00  SNR19= 36.4 dB
+  eps=1.0e-04  sigma_theta=0.0257 rad  G(20X)=1.00  SNR19= 36.9 dB
+  eps=2.0e-04  sigma_theta=0.0250 rad  G(20X)=1.00  SNR19= 36.1 dB
+  eps=5.0e-04  sigma_theta=0.0259 rad  G(20X)=0.99  SNR19= 36.3 dB
+  eps=1.0e-03  sigma_theta=0.0274 rad  G(20X)=0.95  SNR19= 35.9 dB
+  eps=2.0e-03  sigma_theta=0.0286 rad  G(20X)=0.89  SNR19= 34.7 dB
+  eps=5.0e-03  sigma_theta=0.0291 rad  G(20X)=0.74  SNR19= 32.2 dB
+
+==========================================================================
+B. angular window length
+==========================================================================
+  n_rev=  8  SNR19= 26.5 dB  G(20X)=1.00
+  n_rev= 16  SNR19= 30.2 dB  G(20X)=1.00
+  n_rev= 32  SNR19= 32.3 dB  G(20X)=1.00
+  n_rev= 48  SNR19= 34.4 dB  G(20X)=1.00
+  n_rev= 64  SNR19= 35.1 dB  G(20X)=1.00
+  n_rev= 84  SNR19= 36.4 dB  G(20X)=0.99
+
+==========================================================================
+C. detectable severity vs number of averaged cycles
+==========================================================================
+  eccentricity=0.00  margins=[ 1.5  3.6  6.1 10.6  7.2]
+  eccentricity=0.02  margins=[ 3.6  8.5 12.4 12.1 16.5]
+  eccentricity=0.05  margins=[ 6.6 13.2 16.  19.  22.2]
+  eccentricity=0.10  margins=[10.1 16.8 19.6 23.  24.8]
+  eccentricity=0.20  margins=[14.4 21.1 24.2 27.3 29.3]
+  eccentricity=0.35  margins=[18.5 25.5 28.2 31.3 33.4]
+
+==========================================================================
+D. cycle-segmentation jitter tolerance
+==========================================================================
+  jitter=0.00 s  aligned= 36.3 dB  unaligned= 16.5 dB
+  jitter=0.02 s  aligned= 36.3 dB  unaligned= 16.5 dB
+  jitter=0.05 s  aligned= 36.3 dB  unaligned= 16.5 dB
+  jitter=0.10 s  aligned= 36.3 dB  unaligned= 16.5 dB
+  jitter=0.25 s  aligned= 36.3 dB  unaligned= 17.4 dB
+  jitter=0.50 s  aligned= 36.9 dB  unaligned= 18.3 dB
+
+results cached -> D:\dongkwan\papers\machines(2026)\outputs\03_parametric\results.json
+elapsed 738 s
+figures written to D:\dongkwan\papers\machines(2026)\outputs\03_parametric

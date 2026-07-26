@@ -1,0 +1,127 @@
+
+==========================================================================
+E. population-scale detection performance and method comparison
+==========================================================================
+  severity=0.00  50/50 drivetrains  [477 s]
+  severity=0.01  50/50 drivetrains  [460 s]
+  severity=0.02  50/50 drivetrains  [461 s]
+  severity=0.05  50/50 drivetrains  [468 s]
+  severity=0.10  50/50 drivetrains  [533 s]
+    AUC sev=0.01 N= 8:  single=0.661  unaligned=0.577  binned=0.670  proposed=0.762
+    AUC sev=0.01 N=32:  single=0.661  unaligned=0.593  binned=0.728  proposed=0.868
+    AUC sev=0.02 N= 8:  single=0.787  unaligned=0.637  binned=0.828  proposed=0.922
+    AUC sev=0.02 N=32:  single=0.787  unaligned=0.662  binned=0.865  proposed=0.983
+    AUC sev=0.05 N= 8:  single=0.968  unaligned=0.781  binned=0.989  proposed=1.000
+    AUC sev=0.05 N=32:  single=0.968  unaligned=0.785  binned=0.999  proposed=1.000
+    AUC sev=0.10 N= 8:  single=1.000  unaligned=0.906  binned=1.000  proposed=1.000
+    AUC sev=0.10 N=32:  single=1.000  unaligned=0.881  binned=1.000  proposed=1.000
+    proposed vs single    (sev 0.01, N=32): median diff +12.0 dB  p=1.78e-15  effect=+1.00
+    proposed vs unaligned (sev 0.01, N=32): median diff +12.6 dB  p=1.78e-15  effect=+1.00
+    proposed vs binned    (sev 0.01, N=32): median diff  +4.2 dB  p=1.78e-15  effect=+1.00
+    proposed vs single    (sev 0.05, N=32): median diff +14.1 dB  p=1.78e-15  effect=+1.00
+    proposed vs unaligned (sev 0.05, N=32): median diff +14.2 dB  p=1.78e-15  effect=+1.00
+    proposed vs binned    (sev 0.05, N=32): median diff  +3.6 dB  p=1.78e-15  effect=+1.00
+    proposed N= 8: threshold 11.0 dB (5 % false alarm) -> detection 0.01:42%, 0.02:82%, 0.05:100%, 0.1:100%
+    proposed N=32: threshold 17.0 dB (5 % false alarm) -> detection 0.01:44%, 0.02:86%, 0.05:100%, 0.1:100%
+  [cached -> results.json:population]
+  [elapsed so far 2459 s]
+
+==========================================================================
+F. residual runout required by the alignment
+==========================================================================
+  runout=0.000  G(20X)=0.99 [0.98, 1.00]  SNR19= 16.7 dB
+  runout=0.005  G(20X)=0.99 [0.98, 1.00]  SNR19= 19.2 dB
+  runout=0.010  G(20X)=0.99 [0.98, 1.00]  SNR19= 21.4 dB
+  runout=0.020  G(20X)=0.99 [0.98, 1.00]  SNR19= 24.6 dB
+  runout=0.040  G(20X)=0.99 [0.98, 1.00]  SNR19= 28.2 dB
+  runout=0.060  G(20X)=0.99 [0.98, 1.00]  SNR19= 30.6 dB
+  runout=0.100  G(20X)=0.99 [0.98, 1.00]  SNR19= 33.4 dB
+  runout=0.150  G(20X)=0.99 [0.98, 1.00]  SNR19= 36.1 dB
+  [cached -> results.json:runout]
+  [elapsed so far 3329 s]
+
+==========================================================================
+G. container-mass (VGM) reporting error
+==========================================================================
+  mass_std= 0.0 t  SNR19= 30.6 dB [30.1, 31.1]  binned= 26.6 dB  b=0.073
+  mass_std= 0.6 t  SNR19= 30.6 dB [30.1, 31.1]  binned= 27.2 dB  b=0.073
+  mass_std= 1.5 t  SNR19= 30.6 dB [30.1, 31.1]  binned= 27.0 dB  b=0.070
+  mass_std= 3.0 t  SNR19= 30.6 dB [30.1, 31.0]  binned= 26.5 dB  b=0.061
+  mass_std= 5.0 t  SNR19= 30.6 dB [30.1, 31.1]  binned= 27.0 dB  b=0.047
+  mass_std= 8.0 t  SNR19= 30.6 dB [30.1, 31.0]  binned= 26.9 dB  b=0.032
+  [cached -> results.json:mass_error]
+  [elapsed so far 3973 s]
+
+==========================================================================
+H. distance from a perfect tachometer
+==========================================================================
+  eps=4.0e-04  reported= 31.0 dB  ideal= 31.0 dB  gap= 0.0 dB [-0.3,  0.3]
+  eps=2.0e-03  reported= 29.6 dB  ideal= 31.0 dB  gap= 1.4 dB [ 1.0,  1.8]
+  eps=5.0e-03  reported= 27.0 dB  ideal= 31.0 dB  gap= 4.1 dB [ 3.3,  4.7]
+  [cached -> results.json:ideal_gap]
+  [elapsed so far 4352 s]
+
+==========================================================================
+I. generality: faults and tooth counts
+==========================================================================
+  gear_tooth_spall   sev=0.00  margin@19.00X= 11.1 dB [ 5.5, 14.6]
+  gear_tooth_spall   sev=0.05  margin@19.00X= 13.3 dB [11.2, 15.7]
+  gear_tooth_spall   sev=0.15  margin@19.00X= 18.5 dB [14.6, 21.7]
+  gear_tooth_spall   sev=0.30  margin@19.00X= 23.1 dB [20.9, 25.2]
+  bearing_inner      sev=0.00  margin@4.80X= -6.0 dB [-6.4, -5.8]
+  bearing_inner      sev=0.05  margin@4.80X= -5.8 dB [-6.1, -5.4]
+  bearing_inner      sev=0.15  margin@4.80X=  6.3 dB [ 6.0,  6.6]
+  bearing_inner      sev=0.30  margin@4.80X= 15.8 dB [15.6, 16.0]
+  unbalance          sev=0.00  margin@1.00X= -1.3 dB [-3.9,  1.3]
+  unbalance          sev=0.05  margin@1.00X=  6.1 dB [ 1.8,  9.5]
+  unbalance          sev=0.15  margin@1.00X= 12.8 dB [ 7.5, 16.7]
+  unbalance          sev=0.30  margin@1.00X= 22.3 dB [21.7, 22.8]
+  z= 17  GMF=17X  G=0.99  SNR(16X)= 29.6 dB
+  z= 20  GMF=20X  G=0.99  SNR(19X)= 30.5 dB
+  z= 23  GMF=23X  G=0.99  SNR(22X)= 26.3 dB
+  z= 31  GMF=31X  G=0.14  SNR(30X)= 15.2 dB
+  [cached -> results.json:generality]
+  [elapsed so far 5497 s]
+
+==========================================================================
+J. controlled verification of the gain law
+==========================================================================
+  deterministic orders (peak-to-floor >= 6 dB): ['1X', '19X', '20X', '21X', '40X']
+  control orders (noise only): ['5X', '10X', '60X']
+  sigma=0.000 rad  G(20X) measured=1.000 predicted=1.000
+  sigma=0.005 rad  G(20X) measured=0.995 predicted=0.995
+  sigma=0.010 rad  G(20X) measured=0.980 predicted=0.980
+  sigma=0.020 rad  G(20X) measured=0.927 predicted=0.923
+  sigma=0.030 rad  G(20X) measured=0.836 predicted=0.835
+  sigma=0.050 rad  G(20X) measured=0.655 predicted=0.607
+  sigma=0.080 rad  G(20X) measured=0.317 predicted=0.278
+  deterministic orders, G_pred >= 0.1:  n=34  RMSE=0.0300  R^2=0.9833  max|err|=0.1325
+  control (noise) orders at sigma=0.08: gain = [1.1  1.33 1.04] -- unaffected, as expected
+  [cached -> results.json:gain_law]
+  [elapsed so far 5510 s]
+
+==========================================================================
+K. computational cost
+==========================================================================
+  32 cycles: extract 1.33s  normalise 0.001s  align 0.23s  average 0.002s
+  49 ms per cargo-handling cycle (653x real time)
+  [cached -> results.json:cost]
+  [elapsed so far 5519 s]
+
+==========================================================================
+M. robustness to noise and slip
+==========================================================================
+  noise_level=0.15  SNR19= 38.1 dB [37.8, 38.5]  G(20X)=1.00
+  noise_level=0.35  SNR19= 31.0 dB [30.6, 31.5]  G(20X)=1.00
+  noise_level=0.70  SNR19= 21.9 dB [21.4, 22.6]  G(20X)=1.00
+  noise_level=1.20  SNR19=  9.0 dB [ 7.5, 10.5]  G(20X)=1.00
+  noise_level=2.00  SNR19=  5.5 dB [ 4.3,  6.8]  G(20X)=0.98
+  slip_std=0.000  BPFO margin= 17.9 dB [17.7, 18.2]
+  slip_std=0.012  BPFO margin= 17.4 dB [17.1, 17.6]
+  slip_std=0.030  BPFO margin= 14.0 dB [13.7, 14.3]
+  slip_std=0.060  BPFO margin=  9.1 dB [ 8.7,  9.4]
+  [cached -> results.json:noise]
+  [elapsed so far 6615 s]
+
+elapsed 6615 s
+figures written to D:\dongkwan\papers\machines(2026)\outputs\04_acceptance

@@ -1,0 +1,33 @@
+==========================================================================
+PIPELINE VERIFICATION - cargo-handling-cycle synchronous averaging
+==========================================================================
+cycles extracted            : 32
+revolutions per cycle       : 84
+order resolution            : 0.0119 X
+reported mass range         : 4.9 - 31.2 t
+  load class 0: 11 cycles
+  load class 1:  7 cycles
+  load class 2: 14 cycles
+
+--- 1. does re-alignment recover a common shaft phase? -------------
+  unaligned  coherent gain: GMF  0.05   sideband(GMF-1X)  0.06
+  aligned    coherent gain: GMF  1.00   sideband(GMF-1X)  0.98
+  (1.00 = fully coherent, 0.18 = random phase, N=32)
+  applied shifts: 3.9574385134995453 - 253.73248180908607 samples of 256 per revolution
+
+--- 2. detectability vs number of averaged cycles ------------------
+  N=  1 | proposed  19.1 dB | binned  19.1 dB (n= 1) | unaligned  19.1 dB | BPFO env  14.3 dB
+  N=  2 | proposed  23.3 dB | binned  23.3 dB (n= 2) | unaligned  22.2 dB | BPFO env  10.8 dB
+  N=  4 | proposed  27.3 dB | binned  23.3 dB (n= 2) | unaligned   7.4 dB | BPFO env  14.8 dB
+  N=  8 | proposed  31.9 dB | binned  29.2 dB (n= 5) | unaligned  18.4 dB | BPFO env  15.3 dB
+  N= 16 | proposed  34.1 dB | binned  30.6 dB (n= 6) | unaligned  18.3 dB | BPFO env  17.3 dB
+  N= 32 | proposed  36.4 dB | binned  34.7 dB (n=14) | unaligned  12.0 dB | BPFO env  17.6 dB
+
+  sideband gain from N=1 to N=32: 17.3 dB   (ideal sqrt(N): 15.1 dB)
+
+--- 3. continuous normalisation vs discrete load-class binning -----
+   8 cycles available -> proposed uses  8, binning uses  5 -> advantage +2.7 dB
+  16 cycles available -> proposed uses 16, binning uses  6 -> advantage +3.5 dB
+  32 cycles available -> proposed uses 32, binning uses 14 -> advantage +1.7 dB
+
+figures written to D:\dongkwan\papers\machines(2026)\outputs\02_pipeline_check

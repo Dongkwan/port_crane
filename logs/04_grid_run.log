@@ -1,0 +1,29 @@
+
+==========================================================================
+P. angular sampling requirement of the alignment
+==========================================================================
+  z= 31  N_theta/z= 6  (N_theta= 186)  G(31X)=0.39
+  z= 31  N_theta/z= 7  (N_theta= 217)  G(31X)=0.23
+  z= 31  N_theta/z= 8  (N_theta= 248)  G(31X)=0.21
+  z= 31  N_theta/z= 9  (N_theta= 279)  G(31X)=0.22
+  z= 31  N_theta/z=10  (N_theta= 310)  G(31X)=0.74
+  z= 31  N_theta/z=11  (N_theta= 341)  G(31X)=0.96
+  z= 31  N_theta/z=12  (N_theta= 372)  G(31X)=0.96
+  z= 31  N_theta/z=14  (N_theta= 434)  G(31X)=0.97
+  z= 31  N_theta/z=16  (N_theta= 496)  G(31X)=0.97
+  z= 40  N_theta/z= 6  (N_theta= 240)  G(40X)=0.42
+  z= 40  N_theta/z= 7  (N_theta= 280)  G(40X)=0.24
+  z= 40  N_theta/z= 8  (N_theta= 320)  G(40X)=0.17
+  z= 40  N_theta/z= 9  (N_theta= 360)  G(40X)=0.16
+  z= 40  N_theta/z=10  (N_theta= 400)  G(40X)=0.59
+  z= 40  N_theta/z=11  (N_theta= 440)  G(40X)=0.95
+  z= 40  N_theta/z=12  (N_theta= 480)  G(40X)=0.96
+  z= 40  N_theta/z=14  (N_theta= 560)  G(40X)=0.96
+  z= 40  N_theta/z=16  (N_theta= 640)  G(40X)=0.96
+  -> both tooth counts retain >= 0.90 from N_theta/z = 11
+  -> the default configuration of this paper sits at N_theta/z = 12.8
+  [cached -> results.json:angular_grid]
+  [elapsed so far 323 s]
+
+elapsed 323 s
+figures written to D:\dongkwan\papers\machines(2026)\outputs\04_acceptance
